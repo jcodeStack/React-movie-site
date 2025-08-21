@@ -1,0 +1,21 @@
+nav {
+    background-color: #f2f2f2;
+    padding: 10px;
+  }
+  
+  ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+  }
+  
+  li {
+    margin: 0 10px;
+    cursor: pointer;
+  }
+  
+  li:hover {
+    color: #333;
+    text-decoration: underline;
+  }
+  
